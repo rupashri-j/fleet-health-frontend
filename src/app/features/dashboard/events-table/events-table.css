@@ -1,0 +1,109 @@
+:host {
+  display: block;
+}
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f4f8;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+}
+
+th {
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+tbody tr {
+  border-bottom: 1px solid #f0f4f8;
+  transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+td {
+  padding: 1.25rem 1.5rem;
+  color: #2c3e50;
+}
+
+td:first-child {
+  font-weight: 500;
+  color: #1a2332;
+}
+
+/* Level badges */
+td:nth-child(3) {
+  font-weight: 600;
+}
+
+/* Error code styling */
+td:nth-child(4) {
+  font-family: 'Courier New', monospace;
+  background: #f8fafc;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+  color: #667eea;
+}
+
+/* Level color coding */
+td:nth-child(3)::before {
+  content: attr(data-level);
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.level-info {
+  background: #dbeafe;
+  color: #0369a1;
+}
+
+.level-warn {
+  background: #fef3c7;
+  color: #a16207;
+}
+
+.level-error {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.no-data {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #94a3b8;
+  font-size: 1rem;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+  th, td {
+    padding: 0.75rem;
+    font-size: 12px;
+  }
+
+  .table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

@@ -1,0 +1,11 @@
+<form [formGroup]="form">
+  <input placeholder="Vehicle ID" formControlName="vehicle" />
+  <input placeholder="Error Code" formControlName="code" />
+
+  <select formControlName="level">
+    <option value="">All</option>
+    <option value="INFO">INFO</option>
+    <option value="WARN">WARN</option>
+    <option value="ERROR">ERROR</option>
+  </select>
+</form>

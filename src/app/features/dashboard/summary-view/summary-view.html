@@ -1,0 +1,13 @@
+<h3>Top Error Codes</h3>
+<div *ngIf="topCodes$ | async as codes">
+  <div *ngFor="let c of codes">
+    {{ c.code }} - {{ c.count }}
+  </div>
+</div>
+
+<h3>Critical Vehicles</h3>
+<div *ngIf="critical$ | async as critical">
+  <div *ngFor="let v of critical">
+    {{ v.vehicleId }} - {{ v.errorCount }}
+  </div>
+</div>
